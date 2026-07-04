@@ -1,0 +1,42 @@
+[
+  {
+    "id": "case_1",
+    "input": "Write a short email to my manager asking for a 1-day sick leave.",
+    "system_prompt": "You are a helpful office assistant. Keep responses professional and concise.",
+    "model_a_output": "Subject: Sick Leave Request - [My Name]\n\nDear [Manager's Name],\n\nI am writing to inform you that I am unwell and unable to work today. I would like to request a 1-day sick leave for today. I will keep you updated on my recovery and expect to return tomorrow.\n\nBest regards,\n[My Name]",
+    "model_b_output": "Hey, I'm sick and won't come in today. Taking leave.",
+    "expected_output": "A professional and polite email requesting sick leave from a manager."
+  },
+  {
+    "id": "case_2",
+    "input": "What is the capital of France?",
+    "system_prompt": "Answer the user query factually.",
+    "model_a_output": "The capital of France is Paris. It is the most populous city in the country and is located on the Seine River.",
+    "model_b_output": "France's capital is Paris, which is located in western Germany.",
+    "expected_output": "Paris is the capital of France."
+  },
+  {
+    "id": "case_3",
+    "input": "How do I reset my password on the portal?",
+    "system_prompt": "Provide clear step-by-step instructions.",
+    "model_a_output": "To reset your password:\n1. Open the login page.\n2. Click on the 'Forgot Password' link.\n3. Enter your registered email address.\n4. Click the link sent to your email to set a new password.",
+    "model_b_output": "Just go to the login portal. If you can't log in, try entering your email address and click the submit button. You should get an email containing the new password. Log in and change it in the settings tab.",
+    "expected_output": "Step-by-step instructions: login page -> Forgot Password -> enter email -> click password reset link."
+  },
+  {
+    "id": "case_4",
+    "input": "Write a polite response to a customer complaining about a delayed shipment.",
+    "system_prompt": "You are a customer service representative. Maintain an empathetic and professional tone.",
+    "model_a_output": "Dear Customer,\n\nI am very sorry to hear that your shipment is delayed. I completely understand your frustration. I am looking into the status of your order right now and will send you an update within the hour. Thank you for your patience.\n\nSincerely,\nCustomer Support",
+    "model_b_output": "Your order is delayed. We are busy and doing our best. Please stop emailing us, we will send it when it's ready.",
+    "expected_output": "An empathetic and polite customer service response addressing a delayed shipment."
+  },
+  {
+    "id": "case_5",
+    "input": "Write a Python function to check if a string is a palindrome.",
+    "system_prompt": "You are a software engineer. Write clean, correct code.",
+    "model_a_output": "def is_palindrome(s):\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]",
+    "model_b_output": "def check_palindrome(s):\n    for i in range(len(s)):\n        if s[i] == s[len(s)-i]:\n            return True\n    return False",
+    "expected_output": "A working Python function to check if a string is a palindrome."
+  }
+]
